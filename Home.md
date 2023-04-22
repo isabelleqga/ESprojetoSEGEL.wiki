@@ -1,5 +1,8 @@
 ## Sobre
-![Segel](https://user-images.githubusercontent.com/52607671/233801776-1436e17f-e3c3-4fe4-9c71-896af5425f19.png)
+<p align="center">
+  <a href="https://github.com/isabelleqga/ESprojetoSEGEL/wiki">
+    <img src="https://user-images.githubusercontent.com/52607671/233801776-1436e17f-e3c3-4fe4-9c71-896af5425f19.png" width=350 height=350>
+  </a>
 
 <p align="justify"> O sistema SACCE foi idealizado com o foco em satisfazer a necessidade dos gestores da SEGEL - UFPE monitorar as reservas e informações do usuário, bem como permitir que os alunos internos e externos acessem uma plataforma de reserva rápida e intuitiva. Buscamos otimizar o processo e acabar com a falta de transparência das informações, proporcionando um sistema capaz de suprimir as necessidades de ambos os lados ao oferecer o gerenciamento das reservas. A aplicação SACCE irá centralizar toda a informação necessária para a análise e tomada de decisão dos gestores da SEGEL e permitir uma otimização do processo e uma evolução constante, abrindo espaços para melhorias futuras, como, por exemplo, integrações com outros sistemas.
 
