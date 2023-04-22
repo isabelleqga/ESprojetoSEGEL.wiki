@@ -12,19 +12,15 @@
 
 ## Iteração 1
 * [Planejamento](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Sprint-1-Planejamento)
-* [Resultados](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Sprint-1-Resultados)
 
 ## Iteração 2
 * [Planejamento](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Sprint-2-Planejamento)
-* [Resultados](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Sprint-2-Resultados)
 
 ## Iteração 3
 * [Planejamento](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Sprint-3-Planejamento)
-* [Resultados](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Sprint-3-Resultados)
 
 ## Iteração 4
 * [Planejamento](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Sprint-4-Planejamento)
-* [Resultados](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Sprint-4-Resultados)
 
 ----------------------------------------------------------------------------------------------------------------
 
