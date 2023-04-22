@@ -1,0 +1,83 @@
+# 1. Pré-Requisitos
+## 1.1. PostgreSQL (recomendado: versão 15)
+* Faça o download do PostgreSQL no [site oficial](https://www.postgresql.org/download/).
+
+## 1.2. Docker
+* Faça o download do Docker Desktop no [site oficial](https://www.docker.com/products/docker-desktop/).
+
+## 1.3. Node.js (recomendado: versão 16.15.1)
+* Faça o download do Node.js no [site oficial](https://nodejs.org/en/blog/release/v16.15.1).
+
+# 2. Como Setar o Ambiente
+## 2.1. Clone o Repositório
+```
+git clone https://github.com/isabelleqga/ESprojetoSEGEL.git
+```
+
+## 2.2. Após clonar o repositório, entre na pasta <i>application</i> e depois na pasta <i>back</i>
+```
+cd Application/
+cd back/
+```
+
+## 2.3. Dentro da pasta raiz criar um arquivo <i>.env</i> e colocar a seguinte informação
+```
+DB_USER=postgres
+DB_PASSWORD=12345
+DB_NAME=segel
+USER_EMAIL=[COLOCAR SEU EMAIL SEM OS COLCHETES]
+USER_PASSWORD=12345
+```
+
+## 2.4. Dentro da pasta <i>applcation</i> criar outro arquivo <i>.env</i>  colocar a seguinte informação
+```
+BASE_URL="postgresql://postgres:12345@postgresql_db:5432/segel"
+SECRET_KEY="!!VAlt+8743∧∧∧01010100110011^^^^^ººººº????NaNHi/?"
+```
+
+## 2.5. Abrir o Docker Desktop
+```
+docker-compose up
+```
+
+## 2.5. Subir o contêiner do Back-End
+```
+docker-compose up --build
+```
+
+## 2.6. Caso tenha dado problema usar o comando abaixo e ir no Docker Desktop para apagar as imagens. Feito isso, voltar para a etapa 2.5.
+```
+docker-compose down
+```
+
+## 2.7. Ir até a pasta <i>applcation</i> e depois na pasta <i>front</i> e rodar o seguinte comando
+```
+yarn dev
+```
+
+# 3. Comandos Úteis
+## 3.1. Baixar as bibliotecas usadas na aplicação
+```
+pip install [NOME BIBLIOTECA]
+```
+
+## 3.2. Baixar o yarn
+```
+npm install yarn
+```
+
+# 4. Acessando a aplicação
+## 4.1. Acessando o back-end da aplicação
+```
+localhost:8000/docs
+```
+
+## 4.2. Acessando o banco de dados da aplicação
+```
+localhost:5050
+```
+
+## 4.3. Acessando o front-end da aplicação
+```
+localhost:3000/login
+```
