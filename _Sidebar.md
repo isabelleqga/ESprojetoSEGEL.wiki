@@ -2,25 +2,28 @@
 ***
 
 ## Acesso a aplicação
+* **[Página Inicial](https://github.com/isabelleqga/ESprojetoSEGEL/wiki)**
 * **[Instalação das dependências](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Installation)**
 ----------------------------------------------------------------------------------------------------------------
 
 # Escolhas da Equipe
 * [Paleta de Cores](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Paleta-de-Cores)
+* [CBL Questions](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/CBL-Questions)
+* [Prototipagem](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Prototipagem)
 
 ----------------------------------------------------------------------------------------------------------------
 
 ## Iteração 1
-* [Planejamento](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Sprint-1-Planejamento)
+* [Planejamento](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Planejamento-1)
 
 ## Iteração 2
-* [Planejamento](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Sprint-2-Planejamento)
+* [Planejamento](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Planejamento-1)
 
 ## Iteração 3
-* [Planejamento](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Sprint-3-Planejamento)
+* [Planejamento](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Planejamento-1)
 
 ## Iteração 4
-* [Planejamento](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Sprint-4-Planejamento)
+* [Planejamento](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Planejamento-1)
 
 ----------------------------------------------------------------------------------------------------------------
 
