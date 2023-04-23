@@ -24,6 +24,11 @@
 ----------------------------------------------------------------------------------------------------------------
 
 ## Engenharia de Software e Banco de Dados
+* [Conceitos de Banco de Dados](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Planejamento-1)
+* [Conceitos de Engenharia de Software](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Planejamento-1)
+* [Práticas Ágeis](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Planejamento-2)
+* [Bugs e Dívidas Técnicas](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Planejamento-3)
+* [Questões Éticas](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Planejamento-4)
 
 ----------------------------------------------------------------------------------------------------------------
 
