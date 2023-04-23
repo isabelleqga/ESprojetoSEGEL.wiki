@@ -26,4 +26,4 @@ Este repositório é destinado ao Back-End e Front-End da aplicação. Para visu
 |Paulo Vitor Alves de Oliveira | pvao@cin.ufpe.br | [Vittorr](https://github.com/Vittorr) |
 |Rodrigo Medeiros Florencio Leal | rmfl2@cin.ufpe.br | [rodrigomfleal](https://github.com/rodrigomfleal)|
 |Thiago Botelho Rodrigues | tbr@cin.ufpe.br | [ThiagorBotelho](https://github.com/ThiagorBotelho) |
-|Vinícius Marçal de Araújo | vma2@cin.ufpe.br | [ViniciusMarcalAraujo](https://github.com/ViniciusMarcalAraujo) |
+|Vinícius Marçal de Araújo | vma2@cin.ufpe.br | [viniciusmarcal](https://github.com/viniciusmarcal) |
