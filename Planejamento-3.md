@@ -23,7 +23,7 @@ Início da Iteração | Término da iteração
 | Separação de atividades | `@isabelle` |
 
 ### O que não foi feito
-> **Nota:** Na terceira iteração conseguimos concluir tudo que foi proposto. Realizamos o desenvolvimento do protótipo que pode ser visto melhor [AQUI]. Também escolhemos as tecnologias que vamos usar, como o Fast API no back e Vue.js no front. Bem como nosso banco de dados sendo o PostgreSQL.
+> **Nota:** Na terceira iteração conseguimos concluir tudo que foi proposto. Realizamos o desenvolvimento do protótipo que pode ser visto melhor na [prototipagem](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Prototipagem). Também escolhemos as tecnologias que vamos usar, como o Fast API no back e Vue.js no front. Bem como nosso banco de dados sendo o PostgreSQL.
 
 ### Planejado para próxima iteração
 * Começar o desenvolvimento da solução
