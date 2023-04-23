@@ -13,29 +13,29 @@ Devido à isto, foi quando respondemos as primeiras 6 questões do CBL Questions
 ### O que estava planejado
 | Atividade | Atribuição |
 | --- | --- |
-| Mussum Ipsum, cacilds vidis litro abertis. Si num tem leite então bota uma pinga aí cumpadi! | `@pessoa1`, `@pessoa2`, `@pessoa3` |
-| Mussum Ipsum, cacilds vidis litro abertis. Si num tem leite então bota uma pinga aí cumpadi! | `@todos` |
+| Ir pessoalmente na SEGEL e conversar com os gestores | `@viniciusmarçal`, `@isabelle`, `@thiagobotelho` |
+| Reunir informações com o cliente suporte (Marlos Ribeiro do STI) | `@todos` |
+| Definir o escopo do projeto | `@todos` |
+| Definir como será a solução | `@todos` |
 
 ### O que foi feito
 | Atividade | Atribuição |
 | --- | --- |
-| Mussum Ipsum, cacilds vidis litro abertis. Si num tem leite então bota uma pinga aí cumpadi! | `@pessoa1`, `@pessoa2`, `@pessoa3` |
-| Mussum Ipsum, cacilds vidis litro abertis. Si num tem leite então bota uma pinga aí cumpadi! | `@todos` |
+| Ir pessoalmente na SEGEL e conversar com os gestores | `@viniciusmarçal`, `@isabelle`, `@thiagobotelho` |
+| Reunir informações com o cliente suporte (Marlos Ribeiro do STI) | `@todos` |
+| Definir como será a solução | `@todos` |
 
 ### O que não foi feito
-* Mussum Ipsum, cacilds vidis litro abertis. Si num tem leite então bota uma pinga aí cumpadi!
-* Mussum Ipsum, cacilds vidis litro abertis. Si num tem leite então bota uma pinga aí cumpadi!
-* Mussum Ipsum, cacilds vidis litro abertis. Si num tem leite então bota uma pinga aí cumpadi!
-> **Nota:** Levante o que não foi realizado e o seu respectivo impedimento.
+* Definir o escopo do projeto
+> **Nota:** Não conseguimos definir o escopo muito bem, pois há muitos problemas a serem resolvidos, seja no processo, na organização, na alta rotatividade, entre outros. A SEGEL possui um problema grave no gerenciamento das informações, logo, acaba impactando no gerenciamento de reservas, na disponibilidade de informações, na manutenção e também na falta de captação de recursos.
 
 ### Planejado para próxima iteração
-* Mussum Ipsum, cacilds vidis litro abertis. Si num tem leite então bota uma pinga aí cumpadi!
-* Mussum Ipsum, cacilds vidis litro abertis. Si num tem leite então bota uma pinga aí cumpadi!
-* Mussum Ipsum, cacilds vidis litro abertis. Si num tem leite então bota uma pinga aí cumpadi! 
+* Definir o escopo do projeto
+* Pensar nas tecnologias da solução e como será feito a arquitetura
+* Realizar levantamento de dados e informações para desenvolvimento do protótipo
 
 ### Lições aprendidas
-* Mussum Ipsum, cacilds vidis litro abertis. Si num tem leite então bota uma pinga aí cumpadi!
-* Mussum Ipsum, cacilds vidis litro abertis. Si num tem leite então bota uma pinga aí cumpadi!
-* Mussum Ipsum, cacilds vidis litro abertis. Si num tem leite então bota uma pinga aí cumpadi!
-> **Nota:** Levante foi aprendido nesta iteração, seja de carácter individual e/ou coletivo.
+* Não tentar resolver tudo e deixar um escopo grande
+* Tenta reunir o máximo de informações possíveis em cada reunião para não precisar ficar voltando e falando com o cliente toda hora
+> **Nota:** Como nosso escopo é instável e com muitas variáveis acabamos ficando bastante perdidos em nossa primeira iteração. Desejamos tentar evitar isso e na próxima iteração já ter um escopo bem definido, além de conseguir mais informações com a SEGEL ou com Marlos.
 
