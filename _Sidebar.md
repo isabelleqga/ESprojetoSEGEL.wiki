@@ -29,7 +29,6 @@
 * [Práticas Ágeis](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Práticas-Ágeis)
 * [Testes](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Testes-do-Projeto)
 * [Bugs e Dívidas Técnicas](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Bugs-e-Dívidas-Técnicas)
-* [Histórias e Questões Éticas](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Histórias-e-Questões-Éticas)
 
 ----------------------------------------------------------------------------------------------------------------
 
