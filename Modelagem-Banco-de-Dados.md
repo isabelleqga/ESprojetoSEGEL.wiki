@@ -10,5 +10,5 @@ Depois, partimos para o modelo lógico para entender sua construção, não send
 ## Físico 
 Já para o modelo físico seguimos fielmente o modelo lógico apenas trazendo para o DDL. Então demos o create table de cada uma e passamos os campos dizendo se eles eram chave primária, estrangeira, NOT NULL, Unique, entre outros. Vale ressaltar também que o banco de dados utilizado foi o PostgreSQL, logo, o DDL criado foi apenas para orientação, já que a sintaxe para criação usando o Fast API conectado ao PostgreSQL possui pequenas mudanças.
 
-## Modelagem
+### Modelagem
 Acesse [este link](https://github.com/isabelleqga/ESprojetoSEGEL/tree/main/4%20Modelagem%20do%20Banco%20de%20Dados) em que há o documento para cada etapa feita do banco de dados. Temos o documento para o modelo conceitual, lógico e físico.
