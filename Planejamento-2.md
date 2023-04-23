@@ -14,7 +14,7 @@ Início da Iteração | Término da iteração
 | Restringir escopo | `@todos` |
 | Definir ferramentas para soluçaõ | `@todos` |
 | Reunir requisitos e informações importantes da SEGEL | `@viniciusmarçal`, `@isabelle`, `@thiagobotelho` |
-| Início da prototipagem | `@todos` |
+| Início da prototipagem | `@viniciusmarçal`, `@paulovitor` |
 
 ### O que foi feito
 | Atividade | Atribuição |
