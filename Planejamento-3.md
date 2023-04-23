@@ -1,4 +1,4 @@
-# Planejamento da iteração 2
+# Planejamento da iteração 3
 
 Início da Iteração | Término da iteração
 ------------ | -------------
