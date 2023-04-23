@@ -17,13 +17,13 @@
 * [Planejamento](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Planejamento-1)
 
 ## Iteração 2
-* [Planejamento](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Planejamento-1)
+* [Planejamento](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Planejamento-2)
 
 ## Iteração 3
-* [Planejamento](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Planejamento-1)
+* [Planejamento](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Planejamento-3)
 
 ## Iteração 4
-* [Planejamento](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Planejamento-1)
+* [Planejamento](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Planejamento-4)
 
 ----------------------------------------------------------------------------------------------------------------
 
