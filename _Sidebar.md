@@ -32,5 +32,11 @@
 * [Termo de Abertura](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Termo-de-Abertura)
 * [Diagrama de Escopo](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Diagrama-de-Escopo)
 * [Matriz SIPOC](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Matriz-SIPOC)
-
+* [Modelagem As-Is](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Modelagem-As-Is-SEGEL)
+* [Modelagem As-Is](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Modelagem-As-Is-SEGEL)
+* [Modelagem As-Is](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Modelagem-As-Is-SEGEL)
+* [Modelagem As-Is](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Modelagem-As-Is-SEGEL)
+* [Modelagem As-Is](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Modelagem-As-Is-SEGEL)
+* [Modelagem As-Is](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Modelagem-As-Is-SEGEL)
+* [Modelagem As-Is](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Modelagem-As-Is-SEGEL)
 * [Postmortem](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Postmortem)
