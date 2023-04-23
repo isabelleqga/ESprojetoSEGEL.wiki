@@ -3,7 +3,7 @@ Essa seção possui como objetivo relatar os problemas enfrentados pela equipe, 
 
 
 ## Bugs
-* a
+* [Preencher]
 
 ## Dívidas Técnicas
-* a
+* [Preencher]
