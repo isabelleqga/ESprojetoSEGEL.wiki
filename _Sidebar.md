@@ -25,6 +25,9 @@
 ## Iteração 4
 * [Planejamento](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Planejamento-4)
 
+## Iteração 5
+* [Planejamento](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Planejamento-5)
+
 ----------------------------------------------------------------------------------------------------------------
 
 ### Gerenciamento do Projeto
