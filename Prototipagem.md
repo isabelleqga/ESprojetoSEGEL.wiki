@@ -6,7 +6,7 @@
 
 
 ## Introdução
-<p align = "justify"> O protótipo tem como objetivo mostrar a visualização da aplicação de modo básico, permitindo entender como serão feitos as telas, quais funcionalidades irão ter e também como é feito a integração. Para acessar o link de nosso figma basta clicar em [nosso prótipo](https://www.figma.com/proto/xnWcOGWqTWh0rima2UJpIZ/SACCE?node-id=6-5&scaling=scale-down&page-id=0%3A1&starting-point-node-id=6%3A5).</p>
+<p align = "justify"> O protótipo tem como objetivo mostrar a visualização da aplicação de modo básico, permitindo entender como serão feitos as telas, quais funcionalidades irão ter e também como é feito a integração. Para acessar o link de nosso figma basta clicar em uma das fotos abaixo que ela irá redirecionar ao link do figma para visualização.</p>
 
 ## Papéis
 
