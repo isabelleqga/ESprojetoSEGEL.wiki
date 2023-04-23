@@ -4,6 +4,7 @@
 ## Acesso a aplicação
 * **[Página Inicial](https://github.com/isabelleqga/ESprojetoSEGEL/wiki)**
 * **[Instalação das dependências](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Installation)**
+
 ----------------------------------------------------------------------------------------------------------------
 
 # Escolhas da Equipe
@@ -22,17 +23,14 @@
 
 ----------------------------------------------------------------------------------------------------------------
 
-### Gerenciamento do Projeto
+## Engenharia de Software e Banco de Dados
 
+----------------------------------------------------------------------------------------------------------------
+
+### Artefatos do Projeto
+
+* [Termo de Abertura](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Termo-de-Abertura)
 * [Diagrama de Escopo](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Diagrama-de-Escopo)
 * [Matriz SIPOC](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Matriz-SIPOC)
-
-
-## Artefatos de Desenvolvimento
-
-* [Documento de Visão](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Documento-de-Vis%C3%A3o)
-
-
-## Encerramento
 
 * [Postmortem](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Postmortem)
