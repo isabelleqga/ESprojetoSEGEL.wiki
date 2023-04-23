@@ -32,9 +32,11 @@
 
 ### Gerenciamento do Projeto
 
+* [Diagrama de Escopo](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Diagrama-de-Escopo)
+
+
 * [Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Termo-de-Abertura-do-Projeto)
 * [Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Projeto)
-* [Plano de Gerenciamento do Escopo](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Escopo)
   * [EAP - Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Estrutura-Anal%C3%ADtica-do-Projeto-(EAP))
 * [Plano de Gerenciamento de Requisitos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-dos-Requisitos)
   * [Matriz de Rastreabilidade de Requisitos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Matriz-de-Rastreabilidade-de-Requisitos)
