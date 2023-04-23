@@ -46,8 +46,8 @@
 * [Plano de Gerenciamento do Escopo do Projeto](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Plano-de-Gerenciamento-do-Escopo-do-Projeto)
 * [Plano de Gerenciamento de Requisitos do Produto](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Plano-de-Gerenciamento-de-Requisitos-do-Produto)
 
-* [Indicadores de Desempenho](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Plano-de-Gerência-de-Riscos)
-* [Modelagem To-Be](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Plano-de-Gerência-de-Riscos)
-* [Plano de Melhoria](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Plano-de-Gerência-de-Riscos)
-* [Termo de Encerramento](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Plano-de-Gerência-de-Riscos)
-* [Postmortem](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Plano-de-Gerência-de-Riscos)
+* [Indicadores de Desempenho](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Indicadores-de-Desempenho)
+* [Modelagem To-Be](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Modelagem-To-Be-SEGEL)
+* [Plano de Melhoria](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Plano-de-Melhoria)
+* [Termo de Encerramento](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Termo-de-Encerramento)
+* [Postmortem](https://github.com/isabelleqga/ESprojetoSEGEL/wiki/Postmortem)
