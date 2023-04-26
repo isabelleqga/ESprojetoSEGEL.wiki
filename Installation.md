@@ -80,3 +80,22 @@ localhost:5050
 ```
 localhost:3000/login
 ```
+
+# 5. Realizando testes
+## 5.1. Acessando o front-end da aplicação
+* Faça download do pytest
+
+## 5.2. Acesse a pasta "6 Tests"
+
+## 5.3. Dentro da pasta criar um ".env" novamente e colocar a seguinte informação
+```
+BASE_URL="postgresql://postgres:[SUA SENHA AQUI]@localhost:5432/[NOME DE UM BANCO SEU CRIADO]"
+SECRET_KEY="!!VAlt+8743∧∧∧01010100110011^^^^^ººººº????NaNHi/?"
+```
+
+## 5.4. Rodar comando:
+```
+pytest -s
+```
+
+> Nota: é importante ressaltar que estes testes são rodando locais, ou seja, em um banco de dados local do PostgreSQL, por isso no .env passamos campos diferentes, como o nome de um banco que criamos localmente e a senha para acessá-lo. Pois, nesse caso, o teste irá acessar o banco para povoá-lo e então remover depois. É diferente de rodar no Docker em que subimos a imagem do banco de dados. Por fim, é importante lembrar que só fizemos isto pois o Docker estava lendo os imports de um jeito diferente do pytest, logo, não conseguíamos testar diretamente no container, nos levando a esta opção de fazer separado.
