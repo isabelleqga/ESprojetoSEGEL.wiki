@@ -12,13 +12,13 @@ O grupo adotou um modelo híbrido com mais ênfase na metodologia ágil. Logo, e
 ## Fotos do grupo envolvido no desenvolvimento com o cliente
 <p align="center">
   <a>
-    <img src="https://user-images.githubusercontent.com/52607671/233867982-4d6c5cb6-aed7-42b0-b249-812c572e6024.png" width=550 height=750>
-    <img src="https://user-images.githubusercontent.com/52607671/233867961-b551d33a-1f9b-4313-b53f-174e32f9b5f0.png" width=550 height=750>
+    <img src="https://user-images.githubusercontent.com/52607671/233867982-4d6c5cb6-aed7-42b0-b249-812c572e6024.png" width=1050 height=750>
+    <img src="https://user-images.githubusercontent.com/52607671/233867961-b551d33a-1f9b-4313-b53f-174e32f9b5f0.png" width=1050 height=750>
   </a>
 
 <p align="center">
   <a>
-    <img src="https://user-images.githubusercontent.com/52607671/233867971-06a33432-2970-45f7-8ab0-b53f873e1a82.png" width=550 height=750>
+    <img src="https://user-images.githubusercontent.com/52607671/233867971-06a33432-2970-45f7-8ab0-b53f873e1a82.png" width=1050 height=750>
   </a>
 
 ## Conclusão
