@@ -85,7 +85,7 @@ localhost:3000/login
 ## 5.1. Acessando o front-end da aplicação
 * Faça download do pytest
 
-## 5.2. Acesse a pasta "6 Tests"
+## 5.2. Acesse a pasta "5 Tests"
 
 ## 5.3. Dentro da pasta criar um ".env" novamente e colocar a seguinte informação
 ```
