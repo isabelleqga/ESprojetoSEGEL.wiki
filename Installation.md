@@ -11,12 +11,11 @@
 # 2. Como Setar o Ambiente
 ## 2.1. Clone o Repositório
 ```
-git clone https://github.com/isabelleqga/ESprojetoSEGEL.git
+git clone https://github.com/projetaogrupoa/segel-app.git
 ```
 
-## 2.2. Após clonar o repositório, entre na pasta <i>application</i> e depois na pasta <i>back</i>
+## 2.2. Após clonar o repositório, entre na pasta <i>back</i>
 ```
-cd Application/
 cd back/
 ```
 
